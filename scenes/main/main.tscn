@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/breathing/breathing_visual.gd" id="1"]
+
+[node name="Main" type="Node2D"]
+
+[node name="BreathingVisual" type="Node2D" parent="."]
+position = Vector2(960, 540)
+script = ExtResource("1")
