@@ -1,7 +1,7 @@
 extends Node2D
 
-@export var min_radius: float = 90.0
-@export var max_radius: float = 180.0
+@export var min_radius: float = 18.0
+@export var max_radius: float = 36.0
 @export var transition_duration: float = 4.0
 
 var circle_radius: float = 90.0
